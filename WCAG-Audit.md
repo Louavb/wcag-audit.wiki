@@ -19,7 +19,7 @@ Ik heb de Lighthouse-test uitgevoerd op desktop met de categorie Accessibility.
 | Handmatig te controleren onderdelen | 10 |
 | Niet van toepassing | 36 |
 
-Lighthouse heeft vijf problemen gevonden. Daarnaast zijn er tien onderdelen die ik zelf nog moet controleren.
+Lighthouse heeft vijf problemen gevonden, hieronder heb ik er 3 neergezet. Daarnaast zijn er tien onderdelen die ik zelf nog moet controleren.
 
 ### 2.2 Gevonden problemen
 
